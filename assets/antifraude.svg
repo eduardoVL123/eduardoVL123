@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="t d">
+  <title id="t">Exemplo de decisão do Antifraude Pix</title>
+  <desc id="d">Cenário de teste conta laranja, com 10 pagadores e conta nova: Pix reprovado com 80 pontos, 60 da regra conta laranja e 20 da regra destino novo.</desc>
+  <style>
+    text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Noto Sans",Helvetica,Arial,sans-serif;fill:#EEF4FA}
+    .m{font-family:Consolas,Menlo,"DejaVu Sans Mono",monospace}
+    .s{fill:#A9BACD}
+  </style>
+  <rect width="1000" height="620" fill="#16243A"/>
+  <text class="s" x="60" y="82" font-size="27">Cenário de teste</text>
+  <text x="60" y="134" font-size="42" font-weight="700">10 pagadores, uma conta nova</text>
+  <text x="60" y="262" font-size="78" font-weight="700" style="fill:#FF9A5C">Pix reprovado</text>
+  <text class="s" x="60" y="312" font-size="30">80 pontos de risco</text>
+  <rect x="60" y="340" width="880" height="14" rx="7" fill="#2A3B55"/>
+  <rect x="60" y="340" width="704" height="14" rx="7" fill="#FF9A5C"/>
+  <text class="s" x="60" y="424" font-size="27">O que pesou na decisão</text>
+  <text class="m" x="60" y="480" font-size="31">CONTA_LARANJA</text><text class="m" x="940" y="480" font-size="31" text-anchor="end">+60</text>
+  <path d="M60 502H940" stroke="#2A3B55" stroke-width="2"/>
+  <text class="m" x="60" y="548" font-size="31">DESTINO_NOVO</text><text class="m" x="940" y="548" font-size="31" text-anchor="end">+20</text>
+</svg>
